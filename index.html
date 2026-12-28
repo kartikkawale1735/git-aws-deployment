@@ -4,27 +4,202 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My AWS Deployment Project</title>
-    <link rel="stylesheet" href="style.css">
+    <title>CloudCore | Infrastructure Dashboard</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0b1120;
+            color: #e5e7eb;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 8%;
+            border-bottom: 1px solid #263247;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #38bdf8;
+        }
+
+        .status {
+            color: #4ade80;
+            font-size: 14px;
+        }
+
+        .hero {
+            padding: 90px 8%;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 46px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #38bdf8;
+        }
+
+        .hero p {
+            color: #94a3b8;
+            font-size: 17px;
+            line-height: 1.7;
+            max-width: 650px;
+            margin: auto;
+        }
+
+        .container {
+            padding: 20px 8% 80px;
+        }
+
+        .container h2 {
+            margin-bottom: 25px;
+            font-size: 25px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #172238;
+            padding: 30px;
+            border: 1px solid #263b59;
+            border-radius: 12px;
+        }
+
+        .card h3 {
+            color: #38bdf8;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: #94a3b8;
+            line-height: 1.6;
+        }
+
+        .button-area {
+            text-align: center;
+            margin-top: 45px;
+        }
+
+        button {
+            background: #0284c7;
+            color: white;
+            border: none;
+            padding: 14px 30px;
+            border-radius: 7px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #0369a1;
+        }
+
+        #message {
+            margin-top: 20px;
+            color: #4ade80;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            border-top: 1px solid #263247;
+            color: #64748b;
+        }
+    </style>
 </head>
+
 <body>
+
     <header>
-        <h1>My Fully Automated AWS Deployment Project!</h1>
-        <p>Deployed using GitHub and AWS EC2</p>
+        <div class="logo">CloudCore.</div>
+        <div class="status">● Infrastructure Online</div>
     </header>
 
-    <main>
-        <h2>My Cloud Computing Project</h2>
-        <p>This website is managed using Git and GitHub.</p>
-        <p>This website is updated using GitHub and AWS EC2 deployment.</p>
-        <button onclick="showMessage()">Click Here</button>
-        <p id="message"></p>
-    </main>
+    <section class="hero">
+        <h1>Building the Future with <span>Cloud Technology</span></h1>
+
+        <p>
+            A practical cloud infrastructure project demonstrating
+            AWS EC2, Amazon S3, GitHub version control and automated
+            website deployment using Linux.
+        </p>
+    </section>
+
+    <section class="container">
+
+        <h2>Our Infrastructure</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>AWS EC2</h3>
+                <p>
+                    Virtual servers running Ubuntu Linux to host
+                    and manage cloud applications.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Amazon S3</h3>
+                <p>
+                    Cloud storage used for automated website
+                    backups and data protection.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>GitHub</h3>
+                <p>
+                    Version control and centralized storage
+                    for website source code.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Automation</h3>
+                <p>
+                    Shell scripts and Cron jobs automate
+                    repetitive backup and deployment tasks.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="button-area">
+            <button onclick="showStatus()">Check Deployment</button>
+            <p id="message"></p>
+        </div>
+
+    </section>
 
     <footer>
-        <p>Powered by AWS | GitHub | Linux</p>
+        CloudCore Infrastructure Project | Powered by AWS and Linux
     </footer>
 
-    <script src="script.js"></script>
+    <script>
+        function showStatus() {
+            document.getElementById("message").innerText =
+                "Website is running successfully on AWS infrastructure!";
+        }
+    </script>
+
 </body>
 </html>
+
